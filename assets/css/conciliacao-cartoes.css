@@ -1,0 +1,75 @@
+/* conciliacao-cartoes.css — estilo da tela de Conciliação de Cartões (padrão Alur/Bootstrap 5) */
+
+body { background: #f5f6f8; }
+.form-label-sm { font-size: .78rem; font-weight: 600; color: #495057; margin-bottom: 2px; }
+.page-header h4 { font-weight: 700; }
+
+/* ═══ LOADING OVERLAY ═══════════════════════════════════════════ */
+.loading-overlay {
+    position: fixed; inset: 0; z-index: 12000;
+    background: rgba(255, 255, 255, .72);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+    backdrop-filter: blur(1px);
+}
+.loading-overlay #loadingMsg { font-weight: 600; color: #0d6efd; }
+
+/* ═══ KPI CARDS ═════════════════════════════════════════════════ */
+.kpi-card {
+    display: flex; align-items: center; gap: 12px;
+    background: #fff; border-radius: 10px; padding: 14px 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .08); height: 100%;
+    border-left: 4px solid #adb5bd;
+}
+.kpi-icon { font-size: 1.6rem; width: 44px; height: 44px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center; color: #fff; }
+.kpi-value { font-size: 1.5rem; font-weight: 700; line-height: 1; }
+.kpi-label { font-size: .74rem; color: #6c757d; margin-top: 3px; }
+
+.kpi-success { border-left-color: #198754; } .kpi-success .kpi-icon { background: #198754; }
+.kpi-warning { border-left-color: #fd7e14; } .kpi-warning .kpi-icon { background: #fd7e14; }
+.kpi-danger  { border-left-color: #dc3545; } .kpi-danger  .kpi-icon { background: #dc3545; }
+.kpi-info    { border-left-color: #0dcaf0; } .kpi-info    .kpi-icon { background: #0dcaf0; }
+.kpi-primary { border-left-color: #0d6efd; } .kpi-primary .kpi-icon { background: #0d6efd; }
+.kpi-teal    { border-left-color: #0d9488; } .kpi-teal    .kpi-icon { background: #0d9488; }
+
+/* ═══ TABELA ════════════════════════════════════════════════════ */
+.cc-table-scroll { max-height: 62vh; overflow: auto; }
+#tabelaBody td { font-size: .82rem; }
+.cc-ok      > td { background: #f6fbf7 !important; }
+.cc-warn    > td { background: #fffaf0 !important; }
+.cc-erro    > td { background: #fdf4f4 !important; }
+.cc-baixado > td { background: #ecfbf8 !important; }
+
+.cc-badge-ok      { background: #198754; color: #fff; }
+.cc-badge-warn    { background: #fd7e14; color: #fff; }
+.cc-badge-erro    { background: #dc3545; color: #fff; }
+.cc-badge-lida    { background: #e9ecef; color: #495057; }
+.cc-badge-baixado { background: #0d9488; color: #fff; }
+
+/* linha ainda não conciliada (apenas lida da planilha) */
+.cc-lida > td { background: #fff; }
+#tabelaBody tr.cc-hidden { display: none; }
+
+/* célula NUFIN/Nº Nota destacada quando encontrado */
+.cc-ref { font-variant-numeric: tabular-nums; font-weight: 600; }
+.cc-dif { color: #dc3545; font-weight: 600; }
+/* desconto/tarifa CIELO (Bruto - Liquido) */
+.cc-desc { color: #b25a00; font-variant-numeric: tabular-nums; }
+
+/* subtotal por dia no fechamento */
+#fechamentoBody tr.cc-subdia > td {
+    background: #eef2ff;
+    font-weight: 700;
+    border-top: 2px solid #c7d2fe;
+    border-bottom: 2px solid #c7d2fe;
+}
+
+/* ═══ CONFIRM/ALERT do ui.js ════════════════════════════════════ */
+.ui-confirm-icon {
+    width: 56px; height: 56px; border-radius: 50%; margin: 0 auto;
+    display: flex; align-items: center; justify-content: center; font-size: 1.6rem; color: #fff;
+}
+.ui-confirm-icon.primary { background: #0d6efd; }
+.ui-confirm-icon.success { background: #198754; }
+.ui-confirm-icon.danger  { background: #dc3545; }
+.ui-confirm-icon.warning { background: #fd7e14; }

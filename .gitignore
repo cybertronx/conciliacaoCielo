@@ -1,9 +1,8 @@
 # Dependencias
 node_modules/
 
-# Artefatos de build (o JSP e gerado por `npm run build`)
-# Descomente se preferir NAO versionar o dist:
-# dist/
+# Artefatos de build / pacote de deploy
+*.zip
 
 # Planilhas reais da CIELO (dados sensiveis do cliente) - NUNCA commitar
 *.xlsx

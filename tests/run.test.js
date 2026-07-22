@@ -5,8 +5,8 @@
  */
 'use strict';
 const assert = require('assert');
-const parser = require('../src/js/planilha.parser.js');
-const matching = require('../src/js/matching.js');
+const parser = require('../assets/js/conciliacao.parser.js');
+const matching = require('../assets/js/conciliacao.matching.js');
 
 let passed = 0, failed = 0;
 function test(nome, fn) {

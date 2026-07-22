@@ -1,12 +1,14 @@
 {
   "name": "conciliacao-cielo-sankhya",
   "version": "1.0.0",
-  "description": "Conciliador de cartoes CIELO x Sankhya (tela JSP + APIs loadRecords/DatasetSP.save)",
+  "description": "Antecipacao de Recebiveis CIELO x Sankhya - concilia a planilha de recebiveis com os titulos do financeiro (tela JSP padrao Alur + api-V5)",
   "scripts": {
-    "build": "node build.js",
     "test": "node tests/run.test.js"
   },
   "author": "Alur / Donizete Antonio da Silva",
   "license": "UNLICENSED",
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "xlsx": "^0.18.5"
+  }
 }
