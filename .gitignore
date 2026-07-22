@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Artefatos de build (o JSP e gerado por `npm run build`)
+# Descomente se preferir NAO versionar o dist:
+# dist/
+
+# Planilhas reais da CIELO (dados sensiveis do cliente) - NUNCA commitar
+*.xlsx
+*.xls
+!samples/*.xlsx
+!samples/*.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

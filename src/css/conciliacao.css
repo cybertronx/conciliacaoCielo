@@ -1,0 +1,54 @@
+/* conciliacao.css - estilo da tela de Conciliacao de Cartoes (padrao Sankhya) */
+
+.cc-wrap { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+
+.snk-box {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background-color: #fafafa;
+}
+
+.snk-flex { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+.snk-flex > div { display: flex; flex-direction: column; }
+
+.snk-label { font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+.snk-input { padding: 4px 6px; font-size: 13px; }
+
+.cc-status { margin: 8px 0; font-size: 13px; padding: 6px 10px; border-radius: 4px; }
+.cc-info  { background: #eef3fb; color: #234; }
+.cc-ok    { background: #e8f6ee; color: #1b5e20; }
+.cc-warn  { background: #fff4e0; color: #7a4b00; }
+.cc-erro  { background: #fdeaea; color: #a01818; }
+
+/* KPIs */
+.cc-kpi { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.cc-kpi-card { flex: 1; min-width: 130px; border-radius: 6px; padding: 12px; text-align: center; border: 1px solid #ddd; background: #fff; }
+.cc-kpi-num { font-size: 26px; font-weight: 700; }
+.cc-kpi-label { font-size: 12px; color: #555; margin-top: 4px; }
+.cc-kpi-card.cc-ok    { border-top: 3px solid #2e7d32; }
+.cc-kpi-card.cc-warn  { border-top: 3px solid #ef8c00; }
+.cc-kpi-card.cc-erro  { border-top: 3px solid #c62828; }
+.cc-kpi-card.cc-muted { border-top: 3px solid #90a4ae; }
+
+/* Grid de resultado */
+.cc-grid { border-collapse: collapse; width: 100%; font-size: 13px; margin-top: 8px; }
+.cc-grid th, .cc-grid td { border: 1px solid #d5d5d5; padding: 6px 8px; }
+.cc-grid th { background: #eee; text-align: left; position: sticky; top: 0; }
+.cc-grid .cc-r { text-align: right; white-space: nowrap; }
+.cc-grid-scroll { max-height: 460px; overflow: auto; border: 1px solid #ddd; border-radius: 4px; }
+
+.cc-row-ok   td { background: #f4fbf6; }
+.cc-row-warn td { background: #fff9ee; }
+.cc-row-erro td { background: #fdf2f2; }
+.cc-status-cell { font-weight: 600; font-size: 12px; }
+
+/* Botoes (mantem o btn/btn-default do Sankhya, com espaco) */
+.snk-btn, .cc-wrap .btn { margin-right: 8px; }
+.cc-toolbar { margin: 10px 0; }
+
+/* Tabela resumo simples */
+.cc-resumo { border-collapse: collapse; }
+.cc-resumo td { padding: 4px 12px 4px 0; border: none; }
+.cc-resumo td:last-child { font-weight: 600; }
